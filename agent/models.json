@@ -1,21 +1,5 @@
 {
     "providers": {
-        "strata": {
-            "baseUrl": "http://localhost:8080/v1",
-            "api": "openai-completions",
-            "apiKey": "none",
-            "models": [
-                {
-                    "id": "qwen3.8-flash-next-nvfp4-nvfp4",
-                    "contextWindow": 131072,
-                    "maxTokens": 131072,
-                    "input": [
-                        "text",
-                        "image"
-                    ]
-                }
-            ]
-        },
         "basalt": {
             "baseUrl": "http://localhost:8080/v1",
             "api": "openai-completions",
@@ -23,6 +7,15 @@
             "models": [
                 {
                     "id": "Qwen3.8-Flash-Next NVIDIA-NVFP4",
+                    "contextWindow": 131072,
+                    "maxTokens": 131072,
+                    "input": [
+                        "text",
+                        "image"
+                    ]
+                },
+                {
+                    "id": "DeepSeek-V4.1-Flash-1017 UD-IQ1_M",
                     "contextWindow": 131072,
                     "maxTokens": 131072,
                     "input": [

@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.5.2",
   "defaultProvider": "llama-swap",
   "defaultModel": "qwen-3-8-27b-mtp",
   "defaultThinkingLevel": "xhigh",
@@ -12,9 +12,9 @@
     "laguna-s-21",
     "nvidia/nemotron-3-ultra-550b-a55b:free",
     "qwen-3-8-flash-next",
-    "qwen3.8-flash-next-nvfp4-nvfp4",
     "Qwen3.8-Flash-Next NVIDIA-NVFP4",
-    "glm-5.3-flash"
+    "glm-5.3-flash",
+    "DeepSeek-V4.1-Flash-1017 UD-IQ1_M"
   ],
   "packages": [],
   "theme": "dark",
