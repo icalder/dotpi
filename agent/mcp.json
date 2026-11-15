@@ -7,6 +7,15 @@
         "codebase-memory-mcp": {
             "command": "codebase-memory-mcp",
             "args": []
+        },
+        "agent-lsp": {
+            "type": "stdio",
+            "command": "agent-lsp",
+            "args": [
+                "go:gopls",
+                "rust:rust-analyzer",
+                "typescript:typescript-language-server,--stdio"
+            ]
         }
     }
 }
