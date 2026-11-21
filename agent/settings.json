@@ -1,24 +1,26 @@
 {
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.6.0",
   "defaultProvider": "llama-swap",
   "defaultModel": "qwen-3-8-27b-mtp",
   "defaultThinkingLevel": "xhigh",
   "enabledModels": [
     "gemma-4-12b",
     "gemma-4-31b",
+    "inkling-2-mini",
     "qwen-3-8-27b-mtp",
+    "daisyrose-27b",
     "ornith-1-5-35b-a3b",
     "muse-glimmer-30b",
     "laguna-s-21",
-    "nvidia/nemotron-3-ultra-550b-a55b:free",
     "qwen-3-8-flash-next",
     "Qwen3.8-Flash-Next NVIDIA-NVFP4",
     "glm-5.3-flash",
-    "DeepSeek-V4.1-Flash-1017 UD-IQ1_M"
+    "DeepSeek-V4.1-Flash-1017 UD-IQ1_M",
+    "Inkling 2 Mini"
   ],
   "packages": [],
   "theme": "dark",
-  "hideThinkingBlock": false,
+  "hideThinkingBlock": true,
   "extensions": [
     "+builtin:mcp"
   ]

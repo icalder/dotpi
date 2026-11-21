@@ -22,6 +22,15 @@
                         "text",
                         "image"
                     ]
+                },
+                {
+                    "id": "Inkling 2 Mini",
+                    "contextWindow": 262144,
+                    "maxTokens": 262144,
+                    "input": [
+                        "text",
+                        "image"
+                    ]
                 }
             ]
         },
@@ -62,7 +71,46 @@
                     "contextWindow": 131072
                 },
                 {
+                    "id": "inkling-2-mini",
+                    "input": [
+                        "text",
+                        "image"
+                    ],
+                    "contextWindow": 262144
+                },
+                {
                     "id": "qwen-3-8-27b-mtp",
+                    "input": [
+                        "text",
+                        "image"
+                    ],
+                    "reasoning": true,
+                    "contextWindow": 131072,
+                    "maxTokens": 131072,
+                    "compat": {
+                        "thinkingFormat": "chat-template",
+                        "supportsReasoningEffort": true,
+                        "chatTemplateKwargs": {
+                            "enable_thinking": {
+                                "$var": "thinking.enabled"
+                            },
+                            "preserve_thinking": true,
+                            "reasoning_effort": {
+                                "$var": "thinking.effort"
+                            }
+                        }
+                    },
+                    "thinkingLevelMap": {
+                        "minimal": null,
+                        "low": "low",
+                        "medium": "medium",
+                        "high": null,
+                        "xhigh": "xhigh",
+                        "max": null
+                    }
+                },
+                {
+                    "id": "daisyrose-27b",
                     "input": [
                         "text",
                         "image"
