@@ -1,5 +1,21 @@
 {
     "mcpServers": {
+        "freecad": {
+            "command": "nix",
+            "args": [
+                "shell",
+                "nixpkgs#uv",
+                "--command",
+                "uvx",
+                "--from",
+                "freecad-mcp==0.1.32",
+                "freecad-mcp",
+                "--only-text-feedback"
+            ],
+            "timeout": 660,
+            "enabled": false,
+            "description": "Drive the FreeCAD GUI over its XML-RPC addon: create and edit documents/objects, run Python in FreeCAD, capture views, run FEM analyses."
+        },
         "cratesio-mcp": {
             "command": "cratesio-mcp",
             "args": []
