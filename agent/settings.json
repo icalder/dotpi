@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.7.0",
   "defaultProvider": "llama-swap",
   "defaultModel": "qwen-3-8-27b-mtp",
   "defaultThinkingLevel": "xhigh",
@@ -18,10 +18,16 @@
     "DeepSeek-V4.1-Flash-1017 UD-IQ1_M",
     "Inkling 2 Mini"
   ],
-  "packages": [],
+  "packages": [
+    "npm:@tintinweb/pi-subagents"
+  ],
   "theme": "dark",
   "hideThinkingBlock": true,
   "extensions": [
     "+builtin:mcp"
-  ]
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3",
+    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"project\"}": "0.26.3"
+  }
 }
