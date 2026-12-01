@@ -12,3 +12,5 @@ run-history.jsonl
 
 node_modules
 pi-skills
+__pycache__/
+*.pyc
