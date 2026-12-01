@@ -20,10 +20,6 @@
             "command": "cratesio-mcp",
             "args": []
         },
-        "codebase-memory-mcp": {
-            "command": "codebase-memory-mcp",
-            "args": []
-        },
         "agent-lsp": {
             "type": "stdio",
             "command": "agent-lsp",
