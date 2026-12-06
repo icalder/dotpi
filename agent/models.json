@@ -24,7 +24,25 @@
                     ]
                 },
                 {
+                    "id": "Hy4-flash NVFP4",
+                    "contextWindow": 131072,
+                    "maxTokens": 131072,
+                    "input": [
+                        "text",
+                        "image"
+                    ]
+                },
+                {
                     "id": "Inkling 2 Mini",
+                    "contextWindow": 262144,
+                    "maxTokens": 262144,
+                    "input": [
+                        "text",
+                        "image"
+                    ]
+                },
+                {
+                    "id": "Qwen4-35B-A3B",
                     "contextWindow": 262144,
                     "maxTokens": 262144,
                     "input": [
@@ -136,6 +154,37 @@
                         "low": "low",
                         "medium": "medium",
                         "high": null,
+                        "xhigh": "xhigh",
+                        "max": null
+                    }
+                },
+                {
+                    "id": "qwen-4-35b-a3b",
+                    "input": [
+                        "text",
+                        "image"
+                    ],
+                    "reasoning": true,
+                    "contextWindow": 262144,
+                    "maxTokens": 131072,
+                    "compat": {
+                        "thinkingFormat": "chat-template",
+                        "supportsReasoningEffort": true,
+                        "chatTemplateKwargs": {
+                            "enable_thinking": {
+                                "$var": "thinking.enabled"
+                            },
+                            "preserve_thinking": true,
+                            "reasoning_effort": {
+                                "$var": "thinking.effort"
+                            }
+                        }
+                    },
+                    "thinkingLevelMap": {
+                        "minimal": null,
+                        "low": "low",
+                        "medium": null,
+                        "high": "high",
                         "xhigh": "xhigh",
                         "max": null
                     }

@@ -1,25 +1,31 @@
 {
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.8.0",
   "defaultProvider": "llama-swap",
   "defaultModel": "qwen-3-8-27b-mtp",
   "defaultThinkingLevel": "xhigh",
+  "modelThinkingLevels": {
+    "llama-swap/qwen-4-35b-a3b": "high"
+  },
   "enabledModels": [
     "gemma-4-12b",
     "gemma-4-31b",
     "inkling-2-mini",
     "qwen-3-8-27b-mtp",
     "daisyrose-27b",
-    "ornith-1-5-35b-a3b",
-    "muse-glimmer-30b",
-    "laguna-s-21",
+    "qwen-4-35b-a3b",
     "qwen-3-8-flash-next",
     "Qwen3.8-Flash-Next NVIDIA-NVFP4",
     "glm-5.3-flash",
-    "DeepSeek-V4.1-Flash-1017 UD-IQ1_M",
-    "Inkling 2 Mini"
+    "Inkling 2 Mini",
+    "Qwen4-35B-A3B",
+    "Hy4-flash NVFP4"
   ],
   "packages": [
-    "npm:@tintinweb/pi-subagents"
+    {
+      "source": "npm:@tintinweb/pi-subagents",
+      "extensions": [],
+      "skills": []
+    }
   ],
   "theme": "dark",
   "hideThinkingBlock": true,
