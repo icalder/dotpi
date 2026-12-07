@@ -4,7 +4,8 @@
   "defaultModel": "qwen-3-8-27b-mtp",
   "defaultThinkingLevel": "xhigh",
   "modelThinkingLevels": {
-    "llama-swap/qwen-4-35b-a3b": "high"
+    "llama-swap/qwen-4-35b-a3b": "high",
+    "basalt/Qwen4-35B-A3B": "high"
   },
   "enabledModels": [
     "gemma-4-12b",

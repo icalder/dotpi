@@ -61,6 +61,6 @@ Apply these five architectural constraints to all generated code to ensure maint
 
 #### General
 - **Two core rules**: *program to an interface, not an implementation*; *favor object composition over class inheritance*.
-
+- **Comments**: only comment to add information or context not discernible from the code. Keep comments as concise as possible.
 
 
