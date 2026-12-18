@@ -15,7 +15,30 @@
                     ]
                 },
                 {
-                    "id": "DeepSeek-V4.1-Flash-1017 UD-IQ1_M",
+                    "id": "Mistral-5-Nano-Preview MXFP4",
+                    "contextWindow": 262144,
+                    "maxTokens": 262144,
+                    "input": [
+                        "text",
+                        "image"
+                    ],
+                    "reasoning": true,
+                    "compat": {
+                        "thinkingFormat": "openai",
+                        "supportsReasoningEffort": true
+                    },
+                    "thinkingLevelMap": {
+                        "off": "none",
+                        "minimal": null,
+                        "low": "low",
+                        "medium": null,
+                        "high": "high",
+                        "xhigh": null,
+                        "max": "max"
+                    }
+                },
+                {
+                    "id": "DeepSeek-V4.1-Flash-1214 UD-IQ1_M",
                     "contextWindow": 131072,
                     "maxTokens": 131072,
                     "input": [
@@ -122,7 +145,21 @@
                         "text",
                         "image"
                     ],
-                    "contextWindow": 262144
+                    "contextWindow": 262144,
+                    "reasoning": true,
+                    "compat": {
+                        "thinkingFormat": "openai",
+                        "supportsReasoningEffort": true
+                    },
+                    "thinkingLevelMap": {
+                        "off": "none",
+                        "minimal": "minimal",
+                        "low": "low",
+                        "medium": "medium",
+                        "high": "high",
+                        "xhigh": "xhigh",
+                        "max": null
+                    }
                 },
                 {
                     "id": "qwen-3-8-27b-mtp",

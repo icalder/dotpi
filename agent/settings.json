@@ -1,32 +1,25 @@
 {
-  "lastChangelogVersion": "1.8.0",
+  "lastChangelogVersion": "1.10.0",
   "defaultProvider": "llama-swap",
-  "defaultModel": "qwen-3-8-27b-mtp",
+  "defaultModel": "qwen-4-35b-a3b",
   "defaultThinkingLevel": "xhigh",
   "modelThinkingLevels": {
     "llama-swap/qwen-4-35b-a3b": "high",
-    "basalt/Qwen4-35B-A3B": "high"
+    "basalt/Qwen4-35B-A3B": "high",
+    "basalt/Mistral-5-Nano-Preview MXFP4": "high"
   },
   "enabledModels": [
     "gemma-4-12b",
     "gemma-4-31b",
-    "inkling-2-mini",
-    "qwen-3-8-27b-mtp",
     "daisyrose-27b",
-    "qwen-4-35b-a3b",
-    "qwen-3-8-flash-next",
     "Qwen3.8-Flash-Next NVIDIA-NVFP4",
-    "glm-5.3-flash",
+    "Mistral-5-Nano-Preview MXFP4",
     "Inkling 2 Mini",
     "Qwen4-35B-A3B",
     "Hy4-flash NVFP4"
   ],
   "packages": [
-    {
-      "source": "npm:@tintinweb/pi-subagents",
-      "extensions": [],
-      "skills": []
-    }
+    "npm:@tintinweb/pi-subagents"
   ],
   "theme": "dark",
   "hideThinkingBlock": true,
@@ -34,7 +27,7 @@
     "+builtin:mcp"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.3",
+    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.27.0",
     "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"project\"}": "0.26.3"
   }
 }
