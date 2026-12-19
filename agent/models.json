@@ -15,6 +15,29 @@
                     ]
                 },
                 {
+                    "id": "Muse Glimmer 1.5 30B NVFP4",
+                    "contextWindow": 262144,
+                    "maxTokens": 262144,
+                    "input": [
+                        "text",
+                        "image"
+                    ],
+                    "reasoning": true,
+                    "compat": {
+                        "thinkingFormat": "openai",
+                        "supportsReasoningEffort": true
+                    },
+                    "thinkingLevelMap": {
+                        "off": null,
+                        "minimal": null,
+                        "low": "low",
+                        "medium": "medium",
+                        "high": "high",
+                        "xhigh": "xhigh",
+                        "max": null
+                    }
+                },
+                {
                     "id": "Mistral-5-Nano-Preview MXFP4",
                     "contextWindow": 262144,
                     "maxTokens": 262144,
@@ -262,13 +285,13 @@
                     ]
                 },
                 {
-                    "id": "muse-glimmer-30b",
+                    "id": "muse-glimmer-1.5-30b",
                     "input": [
                         "text",
                         "image"
                     ],
                     "reasoning": true,
-                    "contextWindow": 131072,
+                    "contextWindow": 262144,
                     "compat": {
                         "thinkingFormat": "chat-template",
                         "supportsReasoningEffort": false,

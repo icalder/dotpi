@@ -11,15 +11,21 @@
   "enabledModels": [
     "gemma-4-12b",
     "gemma-4-31b",
+    "muse-glimmer-1.5-30b",
     "daisyrose-27b",
     "Qwen3.8-Flash-Next NVIDIA-NVFP4",
+    "Muse Glimmer 1.5 30B NVFP4",
     "Mistral-5-Nano-Preview MXFP4",
     "Inkling 2 Mini",
     "Qwen4-35B-A3B",
     "Hy4-flash NVFP4"
   ],
   "packages": [
-    "npm:@tintinweb/pi-subagents"
+    {
+      "source": "npm:@tintinweb/pi-subagents",
+      "extensions": [],
+      "skills": []
+    }
   ],
   "theme": "dark",
   "hideThinkingBlock": true,
